@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mellow Room</title>
+    <meta name="description" content="大人かわいい私だけの特別なルームウェア">
+
+    <!--ファビコン-->
+    <link rel="icon" type="image/ico" href="images/favicon.ico">
+
+    <!--リセットCSS-->
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+
+    <!--Googleフォント-Quicksand-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <!--Googleフォント-NotoSansJP-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+    <!-- SlickのCSS -->
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+
+    <!--オリジナルCSS-->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="background">
+  <div id="pagetop"></div>
+  <!-- ヘッダー -->
+    <header class="page-header">
+    <div class="header-container">
+        <!-- ハンバーガー -->
+        <button class="navbtn" aria-label="メニューを開く">
+         <img class="icon-open"  src="images/icon-open.png"  alt="">
+         <img class="icon-close" src="images/icon-close.png" alt="">
+        </button>
+        <!-- ロゴ -->
+        <div class="logo">
+         <a href="index.html"><img src="images/logo.svg" alt="logo"></a>
+        </div>
+        <!-- 右側アイコン -->
+         <div class="header-icons">
+            <a href="#" aria-label="お気に入り" title="お気に入り"><img src="images/like.png" alt=""></a>
+            <a href="login.html" aria-label="ログイン" title="会員ログイン"><img src="images/login.png" alt=""></a>
+            <a href="onlineshop.html" aria-label="カート" title="カート"><img src="images/bag.png" alt=""></a>
+         </div>
+    </div>
+  <!-- ハンバーガーメニュー（2階層・3階層） -->
+       <nav class="header-nav">
+        <ul class="collapse">
+          <li><a class="quicksand" href="onlineshop.html">Online Shop</a></li>
+          <li><a class="quicksand" href="#">Information</a>
+           <ul><li><a class="quicksand sub-page" href="#">-News</a></li>
+           <li><a class="quicksand sub-page" href="#" title="お問い合わせ">-Contact us</a></li></ul></li>
+          <li><a class="quicksand" href="company.html">Company</a>
+           <ul>
+            <li><a class="quicksand sub-page" href="company.html#aboutus">-About us</a></li>
+            <li><a class="quicksand sub-page" href="company.html#recruit" title="採用情報">-Recruit</a></li>
+           </ul>
+          </li>
+        </ul>
+       </nav>
+    </header>
+
+    <div class="gatefold"></div>
+    <!-- この部分の要素が画像の下に隠れる -->
+    <section>
+      <div id="mv">
+       <ul class="slider">
+        <li><img src="images/toppage-banner/banner1.jpg" alt="mv1"></li>
+        <li><img src="images/toppage-banner/banner6.jpg" alt="mv1"></li>
+        <li><img src="images/toppage-banner/banner2.jpg" alt="mv2"></li>
+        <li><img src="images/toppage-banner/banner3.jpg" alt="mv3"></li>
+        <li><a href="company.html#recruit"><img src="images/toppage-banner/banner4.jpg" alt="mv4"></a></li>
+       </ul>
+      </div>
+    </section>
+
+  <!-- main -->
+    <main class="height">
+      <section id="all-series" class="wrapper">
+        <h2 class="quicksand heading-2">Series</h2>
+        <div class="card-frame"><!--card-frame-->
+         <div class="card fadein-section"><!--card-->
+          <span class="badge-new quicksand">NEW</span>
+            <h4 class="quicksand series-name series-holiday">Holiday Glow</h4>
+            <h5>ぬくもり抱きしめて</h5>
+            <div class="img-text">
+             <div>
+              <img src="images/holidayglow.jpeg" alt="Holiday Glowのビジュアル">
+             </div>
+             <p>寒い冬でも暖かいニット風もこもこ素材を使用。<br>ぬくもり抱きしめてクリスマスをさらに彩って。</p>
+            </div>
+            <a class="quicksand btn hover-lift" href="onlineshop.html#holidayglow">View Series</a>
+         </div><!--card-->
+         <div class="card fadein-section"><!--card-->
+          <span class="badge-new quicksand">NEW</span>  
+            <h4 class="quicksand series-name series-rabbit">Rabbit Retreat</h4>
+            <h5>ふんわり癒しのひととき</h5>
+            <div class="img-text">
+             <div>
+              <img src="images/rabbit-retreat.jpg" alt="Rabbit Retreatのビジュアル">
+             </div>
+             <p>癒しとリラックスの肌ざわりのよい素材を使用。<br>ふんわりふんわり包み込まれる癒しのひとときを過ごして。</p>
+            </div>
+            <a class="quicksand btn hover-lift" href="onlineshop.html#rabbitretreat">View Series</a>
+         </div><!--card-->
+         <div class="card fadein-section"><!--card-->
+            <h4 class="quicksand series-name series-moonlight">Moonlight Feline</h4>
+            <h5>あなたを包み込むやすらぎ</h5>
+            <div class="img-text">
+              <div>
+               <img src="images/moonlightfeline.jpeg" alt="Moonlight Felineのビジュアル">
+              </div>
+             <p>オールシーズン快適なレーヨン混生地を使用。<br>やわらかい肌ざわりであなたを包み込むやすらぎ。</p>
+            </div>
+            <a class="quicksand btn hover-lift" href="onlineshop.html#moonlightfeline">View Series</a>
+         </div><!--card-->
+         <div class="card fadein-section"><!--card-->
+            <h4 class="quicksand series-name series-cherry">Cherry Belle</h4>
+            <h5>繊細な輝き 私だけの特別</h5>
+            <div class="img-text">
+             <div>
+              <img src="images/Cherrybelle.jpeg" alt="Cherry Belleのビジュアル">
+             </div>
+             <p>上質なサテン生地を使用。<br>さりげない艶感と繊細な輝き 私だけの特別なナイトウェア。</p>
+            </div>
+            <a class="quicksand btn hover-lift" href="onlineshop.html#cherrybelle">View Series</a>
+         </div><!--card-->
+        </div><!--card-frame-->
+      </section>
+
+      <section id="about-us" class="wrapper fadein-section">
+        <div>
+          <h2 class="heading-2 aboutus-title">ブランドに込めた想い</h2>
+          <h3 class="quicksand heading-3 concept">Be Mellow, love yourself.</h3>
+          <p>おうちで過ごすひとときに、心までほぐれるやさしい着心地。<br>いつもの自分を、そっと彩る特別なルームウェア。</p>
+        </div>
+      </section>
+      <div class="section-border"></div>
+      <section id="news" class="wrapper">
+        <h2 class="quicksand heading-2">News</h2>
+        <div class="card-frame-news">
+            <div class="card-news">
+                <div><img class="hover-lift" src="images/news1.png" alt="キャンペーンのお知らせ"></div>
+                <div class="news-title">
+                 <p>2025.12.1</p>
+                 <a class="hover-text" href="#">キャンペーンのお知らせ</a>
+                </div>
+            </div>
+            <div class="card-news">
+                <div><img class="hover-lift" src="images/news2.png" alt="新シリーズの発売決定！"></div>
+                <div class="news-title">
+                 <p>2025.11.15</p>
+                 <a class="hover-text" href="#">新シリーズの発売決定！</a>
+                </div>
+            </div>
+            <div class="card-news">
+                <div><img class="hover-lift" src="images/news3.png" alt="採用情報公開のお知らせ"></div>
+                <div class="news-title">
+                 <p>2025.11.1</p>
+                 <a class="hover-text" href="#">採用情報公開のお知らせ</a>
+                </div>
+            </div>
+        </div>
+        <a class="quicksand btn hover-lift" href="#">View All News</a>
+      </section>
+    </main>
+
+    <footer class="wrapper">
+      <div class="footer-main-content">
+        <!-- 左側のカラムグループ -->
+        <div class="footer-column-group">
+            <div class="footer-column">
+                <h5 class="quicksand"><a href="onlineshop.html">Online shop</a></h5>
+                <ul>
+                 <li><a class="quicksand" href="login.html">-Login</a></li>
+                </ul>
+                <h5 class="quicksand">Information</h5>
+                <ul>
+                 <li><a class="quicksand" href="#">-News</a></li>
+                 <li><a class="quicksand" href="#">-Contact us</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- 右側のカラムグループ -->
+        <div class="footer-column-group">
+            <div class="footer-column">
+              <h5><a class="quicksand" href="company.html">Company</a></h5>
+                <ul>
+                  <li><a class="quicksand" href="#">-About us</a></li>
+                  <li><a class="quicksand" href="#">-Recruit</a></li>
+                  <li><a class="quicksand" href="company.html#corporate">-Corporate profile</a></li>
+                </ul>
+              <h5 class="quicksand">Follow us</h5>
+                <!-- インスタグラムアイコンのプレースホルダ -->
+                <div class="instagram-icon"><img src="images/Instagram_Glyph_Gradient.png" alt="Instagram"></div>
+            </div>
+        </div>
+      </div>
+      
+      <!-- 利用規約や著作権などの最下部エリア -->
+      <div class="footer-bottom-links">
+        <a href="#">特定商取引法に基づく表記</a>
+        <a href="#">プライバシーポリシー</a>
+        <a href="#">利用規約</a>
+      </div>
+      <div>
+      <small class="copyright-text">&copy;Mellow Style inc.2025</small>
+      </div>
+    </footer>
+
+<!--ページトップへ-->
+    <a href="#pagetop" class="pagetop-btn">▲</a>
+
+<!--ハンバーガーメニュー-->
+    <script src="js/script.js"></script>
+    
+<!--スクロール位置復元をオフ-->
+    <script>
+if ('scrollRestoration' in history) {
+  history.scrollRestoration = 'manual';
+} else {
+  window.onbeforeunload = function () {
+    window.scrollTo(0, 0);
+  };
+}
+    </script>
+
+<!--ドア演出-->
+    <script>
+  window.doorOpened = window.doorOpened || false;
+  window.lockScroll = window.lockScroll || true;
+
+  window.addEventListener('load', () => {
+    const gate = document.querySelector('.gatefold');
+    if (!gate) return;
+
+    // 読み込み完了から「1秒後（1000ms）」に扉を開く処理を開始
+    // ※時間は好みに合わせて変更してください
+    setTimeout(() => {
+      gate.classList.add('door-open');
+      
+      // 扉が開くアニメーション（CSSのtransition）が終わるのを待ってから非表示にする
+      // ここでは3秒後に設定しています
+      setTimeout(() => {
+        gate.style.display = 'none';
+      }, 3000); 
+
+    }, 1000); 
+  });
+</script>
+  
+
+
+<!-- jQuery（slickが動くための必須ライブラリ） -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<!-- Slick本体 -->
+<script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+    <script type="text/javascript">
+  $(document).ready(function(){
+    $('.slider').slick({
+      autoplay: true,
+      autoplaySpeed:4000,//4秒ごとに切り替え
+      pauseOnHover: false,
+      dots: true,
+      arrows:true,
+      centerMode:true,   //前後のスライドの端を表示
+      centerPadding:'10%',   //左右にどれくらい見せるか
+      slidesToShow:1,   //中央表示は１枚
+      responsive: [          // スマホでの表示調整（必要に応じて）
+      {
+        breakpoint: 768,
+        settings: {
+          arrows: false,       // 矢印を消す
+          dots: false,         // ドットを消す
+          centerMode: true,
+          centerPadding: '0px', // 左右の余白をなくして画像を画面いっぱいに
+          slidesToShow: 1
+        }
+      }
+    ]
+    });
+  });
+    </script>
+    
+<!--logoアニメーション-->
+    <script src="js/startanimation.js"></script>
+
+<!--フェードインアニメーション-->
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const targets = document.querySelectorAll('.fadein-section');
+
+    const observer = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          obs.unobserve(entry.target); // 一度表示したら監視解除
+        }
+      });
+    }, {
+      threshold: 0.25   // 要素の20%が見えたら発火
+    });
+
+    targets.forEach(el => observer.observe(el));
+  });
+</script>
+
+</body>
+</html>
